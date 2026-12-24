@@ -1,9 +1,13 @@
-document.addEventListener("DOMContentLoaded", () => {
-  // Footer year
-  const year = document.querySelector("[data-year]");
-  if (year) year.textContent = new Date().getFullYear();
 
-  // Mobile navigation
+document.addEventListener("DOMContentLoaded", () => {
+
+  // 1. Footer year
+  const year = document.querySelector("[data-year]");
+  if (year) {
+    year.textContent = new Date().getFullYear();
+  }
+
+  // 2. Mobile navigation
   const toggle = document.querySelector(".menu-toggle");
   const nav = document.querySelector(".main-nav");
 
@@ -15,7 +19,7 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  // Youngen contact form - Formspree
+  // 3. Youngen contact form - Formspree
   const form = document.querySelector("#contactForm");
 
   if (form) {
@@ -29,8 +33,10 @@ document.addEventListener("DOMContentLoaded", () => {
 
       const originalText = button.textContent;
 
+      // Sending state
       button.disabled = true;
       button.textContent = "Sending...";
+      status.className = "form-status";
       status.textContent = "Sending your inquiry. Please wait.";
 
       try {
@@ -48,26 +54,40 @@ document.addEventListener("DOMContentLoaded", () => {
         const result = await response.json();
 
         if (response.ok && result.ok !== false) {
+
+          // Success state
+          status.className = "form-status success";
           status.textContent =
             "Thank you! Your inquiry has been submitted successfully. We will get back to you soon.";
 
           form.reset();
+
         } else {
+
+          // Error state
           const errorMessage = result.errors
             ? result.errors.map(error => error.message).join(", ")
             : "Please try again later.";
 
+          status.className = "form-status error";
           status.textContent =
             "Submission failed: " + errorMessage;
         }
 
       } catch (error) {
+
+        // Network error
+        status.className = "form-status error";
         status.textContent =
           "Unable to submit your inquiry. Please check your internet connection and try again.";
+
       } finally {
+
         button.disabled = false;
         button.textContent = originalText;
+
       }
     });
   }
+
 });
