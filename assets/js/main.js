@@ -1,7 +1,9 @@
 document.addEventListener("DOMContentLoaded", () => {
+  // Footer year
   const year = document.querySelector("[data-year]");
   if (year) year.textContent = new Date().getFullYear();
 
+  // Mobile navigation
   const toggle = document.querySelector(".menu-toggle");
   const nav = document.querySelector(".main-nav");
 
@@ -13,34 +15,59 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  // Contact form email submission
+  // Youngen contact form - Formspree
   const form = document.querySelector("#contactForm");
 
   if (form) {
-    form.addEventListener("submit", (event) => {
+    form.addEventListener("submit", async (event) => {
       event.preventDefault();
 
-      const data = new FormData(form);
+      const status = form.querySelector(".form-status");
+      const button = form.querySelector('button[type="submit"]');
 
-      // Official Youngen email address
-      const recipient = "youngen.inc@youngenbj.com";
+      if (!form.reportValidity()) return;
 
-      const subject = encodeURIComponent(
-        "Youngen Website Inquiry: " + data.get("type")
-      );
+      const originalText = button.textContent;
 
-      const body = encodeURIComponent(
-        "Name: " + data.get("name") + "\n" +
-        "Institution / Organization: " + data.get("organization") + "\n" +
-        "Work Email: " + data.get("email") + "\n" +
-        "Inquiry Type: " + data.get("type") + "\n\n" +
-        "Message:\n" + data.get("message")
-      );
+      button.disabled = true;
+      button.textContent = "Sending...";
+      status.textContent = "Sending your inquiry. Please wait.";
 
-      const mailtoLink =
-        `mailto:${recipient}?subject=${subject}&body=${body}`;
+      try {
+        const response = await fetch(
+          "https://formspree.io/f/mkjbpabn",
+          {
+            method: "POST",
+            body: new FormData(form),
+            headers: {
+              "Accept": "application/json"
+            }
+          }
+        );
 
-      window.location.href = mailtoLink;
+        const result = await response.json();
+
+        if (response.ok && result.ok !== false) {
+          status.textContent =
+            "Thank you! Your inquiry has been submitted successfully. We will get back to you soon.";
+
+          form.reset();
+        } else {
+          const errorMessage = result.errors
+            ? result.errors.map(error => error.message).join(", ")
+            : "Please try again later.";
+
+          status.textContent =
+            "Submission failed: " + errorMessage;
+        }
+
+      } catch (error) {
+        status.textContent =
+          "Unable to submit your inquiry. Please check your internet connection and try again.";
+      } finally {
+        button.disabled = false;
+        button.textContent = originalText;
+      }
     });
   }
 });
