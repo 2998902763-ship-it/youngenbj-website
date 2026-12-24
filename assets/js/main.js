@@ -4,6 +4,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
   const toggle = document.querySelector(".menu-toggle");
   const nav = document.querySelector(".main-nav");
+
   if (toggle && nav) {
     toggle.addEventListener("click", () => {
       const open = nav.classList.toggle("open");
@@ -12,26 +13,34 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
+  // Contact form email submission
   const form = document.querySelector("#contactForm");
+
   if (form) {
     form.addEventListener("submit", (event) => {
       event.preventDefault();
+
       const data = new FormData(form);
-      const recipient = "ADD_OFFICIAL_EMAIL";
-      const subject = encodeURIComponent("Youngen website inquiry: " + data.get("type"));
+
+      // Official Youngen email address
+      const recipient = "youngen.inc@youngenbj.com";
+
+      const subject = encodeURIComponent(
+        "Youngen Website Inquiry: " + data.get("type")
+      );
+
       const body = encodeURIComponent(
         "Name: " + data.get("name") + "\n" +
-        "Institution: " + data.get("organization") + "\n" +
-        "Email: " + data.get("email") + "\n" +
-        "Inquiry type: " + data.get("type") + "\n\n" +
+        "Institution / Organization: " + data.get("organization") + "\n" +
+        "Work Email: " + data.get("email") + "\n" +
+        "Inquiry Type: " + data.get("type") + "\n\n" +
         "Message:\n" + data.get("message")
       );
-      const status = form.querySelector(".form-status");
-      if (recipient === "ADD_OFFICIAL_EMAIL") {
-        status.textContent = "Please replace ADD_OFFICIAL_EMAIL in contact.html and main.js with the company's verified email address before using this form.";
-        return;
-      }
-      window.location.href = `mailto:${recipient}?subject=${subject}&body=${body}`;
+
+      const mailtoLink =
+        `mailto:${recipient}?subject=${subject}&body=${body}`;
+
+      window.location.href = mailtoLink;
     });
   }
 });
