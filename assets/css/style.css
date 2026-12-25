@@ -104,3 +104,34 @@
 .partner-hero .hero-copy {
   max-width: 1100px;
 }
+
+/* ABOUT PAGE - SERVICE ACCORDION */
+
+.about-service-accordion {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.service-description {
+  padding: 5px 26px 20px;
+  color: #68798a;
+  font-size: 14px;
+  line-height: 1.85;
+}
+
+.service-description p {
+  margin: 0;
+}
+
+/* ABOUT PAGE - PROGRAM TEXT CARDS */
+
+.about-program-card {
+  min-height: 175px;
+  display: flex;
+  align-items: center;
+}
+
+.about-program-content {
+  width: 100%;
+}
