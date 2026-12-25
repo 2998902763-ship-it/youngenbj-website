@@ -135,3 +135,60 @@
 .about-program-content {
   width: 100%;
 }
+
+
+/* ABOUT INTRODUCTION ENHANCEMENTS */
+
+.about-established {
+  color: #71849a;
+}
+
+.about-intro .intro-established {
+  margin-top: 18px;
+  color: #71849a;
+  font-size: 13px;
+  letter-spacing: 0.5px;
+  line-height: 1.7;
+}
+
+.about-intro .intro-stats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin: 28px 0;
+}
+
+.about-intro .intro-stat {
+  padding: 22px;
+  background: #f0f5fa;
+  border: 1px solid #e1eaf3;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.about-intro .intro-stat strong {
+  color: #153653;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.about-intro .intro-stat span {
+  color: #71849a;
+  font-size: 10px;
+  letter-spacing: 1px;
+  font-weight: 600;
+}
+
+.about-intro .intro-copy h3 {
+  color: #153653;
+  font-size: 21px;
+  margin: 28px 0 14px;
+}
+
+@media(max-width:768px) {
+  .about-intro .intro-stats {
+    grid-template-columns: 1fr 1fr;
+  }
+}
