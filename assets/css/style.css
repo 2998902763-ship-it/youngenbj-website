@@ -393,14 +393,14 @@
 }
 
 /* Center Degree Program Cards */
-.program-category:last-of-type .program-grid {
+#degree-program .program-grid {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
     gap: 24px;
 }
 
-.program-category:last-of-type .program-card {
+#degree-program .program-card {
     width: calc((100% - 24px) / 2);
     max-width: 380px;
 }
