@@ -394,13 +394,18 @@
 
 /* Center Degree Program Cards */
 #degree-program .program-grid {
-    display: flex;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 380px));
     justify-content: center;
-    flex-wrap: wrap;
     gap: 24px;
+    width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+    box-sizing: border-box;
 }
 
 #degree-program .program-card {
-    width: calc((100% - 24px) / 2);
+    width: 100%;
     max-width: 380px;
+    box-sizing: border-box;
 }
