@@ -192,3 +192,202 @@
     grid-template-columns: 1fr 1fr;
   }
 }
+
+
+/* ==========================================
+   OUTBOUND PROGRAMS - NEW SHOWCASE DESIGN
+========================================== */
+
+/* Three-column program layout */
+.program-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    align-items: stretch;
+}
+
+/* Program cards */
+.program-card {
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid #e1e8ef;
+    border-radius: 8px;
+    background: #fff;
+    transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.program-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 30px rgba(7, 22, 61, .09);
+}
+
+/* Image carousel */
+.program-carousel {
+    position: relative;
+    width: 100%;
+    height: 230px;
+    overflow: hidden;
+    background: #eaf4fb;
+}
+
+.program-carousel img {
+    display: none;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.program-carousel img.active {
+    display: block;
+}
+
+/* Carousel navigation buttons */
+.carousel-prev,
+.carousel-next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 34px;
+    height: 34px;
+    border: none;
+    border-radius: 50%;
+    background: rgba(7, 22, 61, .72);
+    color: white;
+    font-size: 17px;
+    cursor: pointer;
+    display: grid;
+    place-items: center;
+    transition: background .2s ease;
+    z-index: 2;
+}
+
+.carousel-prev {
+    left: 12px;
+}
+
+.carousel-next {
+    right: 12px;
+}
+
+.carousel-prev:hover,
+.carousel-next:hover {
+    background: #1688c6;
+}
+
+/* Carousel dots */
+.carousel-dots {
+    position: absolute;
+    bottom: 12px;
+    left: 0;
+    right: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+    z-index: 2;
+}
+
+.carousel-dots button {
+    width: 7px;
+    height: 7px;
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, .6);
+    cursor: pointer;
+    transition: all .2s ease;
+}
+
+.carousel-dots button.active {
+    width: 19px;
+    border-radius: 5px;
+    background: #fff;
+}
+
+/* Program descriptions */
+.program-card-body {
+    padding: 24px 22px 27px;
+}
+
+.program-card-body .eyebrow {
+    font-size: 9px;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+.program-card h3 {
+    font: 700 19px/1.35 Manrope, sans-serif;
+    color: var(--navy);
+    margin: 8px 0 12px;
+}
+
+.program-card-body p:not(.eyebrow) {
+    font-size: 12px;
+    line-height: 1.8;
+    color: var(--muted);
+    margin: 0;
+}
+
+/* Category spacing */
+.program-category {
+    padding-top: 85px;
+    padding-bottom: 85px;
+}
+
+.category-intro {
+    margin-bottom: 42px;
+}
+
+.category-intro p:last-child {
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* Alternating category background */
+.alt-category {
+    background: #f4f8fb;
+}
+
+/* Medium screens */
+@media (max-width: 950px) {
+    .program-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    .program-carousel {
+        height: 210px;
+    }
+}
+
+/* Mobile screens */
+@media (max-width: 700px) {
+    .program-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .program-category {
+        padding-top: 60px;
+        padding-bottom: 60px;
+    }
+
+    .program-carousel {
+        height: 230px;
+    }
+
+    .program-card-body {
+        padding: 22px;
+    }
+
+    .program-card h3 {
+        font-size: 20px;
+    }
+}
+
+/* Small mobile screens */
+@media (max-width: 430px) {
+    .program-carousel {
+        height: 210px;
+    }
+}
