@@ -89,5 +89,64 @@ document.addEventListener("DOMContentLoaded", () => {
       }
     });
   }
+  // 4. Outbound program image carousels
+  const carousels = document.querySelectorAll(".program-carousel");
 
+  carousels.forEach((carousel) => {
+    const images = carousel.querySelectorAll("img");
+    const prevButton = carousel.querySelector(".carousel-prev");
+    const nextButton = carousel.querySelector(".carousel-next");
+    const dotsContainer = carousel.querySelector(".carousel-dots");
+
+    if (!images.length) return;
+
+    let currentIndex = 0;
+
+    // Create navigation dots
+    if (dotsContainer) {
+      dotsContainer.innerHTML = "";
+
+      images.forEach((image, index) => {
+        const dot = document.createElement("button");
+        dot.type = "button";
+        dot.setAttribute("aria-label", `Go to image ${index + 1}`);
+
+        dot.addEventListener("click", () => {
+          showImage(index);
+        });
+
+        dotsContainer.appendChild(dot);
+      });
+    }
+
+    const dots = dotsContainer
+      ? dotsContainer.querySelectorAll("button")
+      : [];
+
+    function showImage(index) {
+      currentIndex = (index + images.length) % images.length;
+
+      images.forEach((image, i) => {
+        image.classList.toggle("active", i === currentIndex);
+      });
+
+      dots.forEach((dot, i) => {
+        dot.classList.toggle("active", i === currentIndex);
+      });
+    }
+
+    if (prevButton) {
+      prevButton.addEventListener("click", () => {
+        showImage(currentIndex - 1);
+      });
+    }
+
+    if (nextButton) {
+      nextButton.addEventListener("click", () => {
+        showImage(currentIndex + 1);
+      });
+    }
+
+    showImage(0);
+  });
 });
