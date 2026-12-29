@@ -639,3 +639,218 @@
 }
 
 
+/* ==========================================
+   U.S. UNIVERSITIES - PARTNER CARDS
+========================================== */
+
+.university-partners .university-details-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px;
+    align-items: start;
+    width: 100%;
+}
+
+.university-partners .university-card {
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid #dce5ee;
+    border-radius: 10px;
+    background: #fff;
+    box-sizing: border-box;
+}
+
+.university-partners .university-cover {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    background: #eaf4fb;
+}
+
+.university-partners .university-cover img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-width: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.university-partners .university-card-info {
+    padding: 26px;
+}
+
+.university-partners .university-card-info h3 {
+    margin: 12px 0;
+}
+
+.university-partners .university-expand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 16px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: var(--navy);
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.university-partners .university-expand:hover {
+    color: var(--blue);
+}
+
+.university-partners .expand-icon {
+    font-size: 18px;
+}
+
+
+/* ==========================================
+   LARGE UNIVERSITY BROCHURE MODAL
+========================================== */
+
+.brochure-modal[hidden] {
+    display: none !important;
+}
+
+.brochure-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 4vh 4vw;
+    box-sizing: border-box;
+}
+
+.brochure-modal-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(4, 13, 35, 0.78);
+    backdrop-filter: blur(4px);
+}
+
+.brochure-modal-dialog {
+    position: relative;
+    z-index: 1;
+    width: min(1200px, 100%);
+    height: 90vh;
+    max-height: 90vh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: 0 24px 80px rgba(0, 0, 0, 0.25);
+    outline: none;
+}
+
+.brochure-modal-header {
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 24px 32px;
+    border-bottom: 1px solid #dce5ee;
+    background: #fff;
+}
+
+.brochure-modal-header .eyebrow {
+    margin-bottom: 8px;
+}
+
+.brochure-modal-header h2 {
+    margin: 0;
+    font-size: clamp(20px, 2vw, 28px);
+    line-height: 1.3;
+}
+
+.brochure-modal-close {
+    flex-shrink: 0;
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #dce5ee;
+    border-radius: 50%;
+    background: #fff;
+    color: var(--navy);
+    font-size: 30px;
+    line-height: 1;
+    cursor: pointer;
+    transition: background .2s ease, color .2s ease;
+}
+
+.brochure-modal-close:hover {
+    background: var(--navy);
+    color: #fff;
+}
+
+.brochure-modal-gallery {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding: 28px 36px 40px;
+    background: #f5f8fb;
+}
+
+.brochure-modal-gallery img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+    margin: 0 auto 24px;
+    background: #fff;
+    box-shadow: 0 3px 14px rgba(7, 22, 61, 0.08);
+}
+
+.brochure-modal-gallery img:last-child {
+    margin-bottom: 0;
+}
+
+/* Prevent background scrolling when modal is open */
+body.brochure-modal-open {
+    overflow: hidden;
+}
+
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media (max-width: 768px) {
+
+    .university-partners .university-details-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .brochure-modal {
+        padding: 10px;
+    }
+
+    .brochure-modal-dialog {
+        width: 100%;
+        height: 94vh;
+        max-height: 94vh;
+        border-radius: 8px;
+    }
+
+    .brochure-modal-header {
+        padding: 18px;
+    }
+
+    .brochure-modal-gallery {
+        padding: 16px;
+    }
+
+}
+
