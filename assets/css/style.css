@@ -496,3 +496,38 @@
     object-position: center;
 }
 
+/* USTB Expanded Brochure - Responsive Fix */
+
+.ustb-card {
+    min-width: 0;
+    max-width: 100%;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+.ustb-card .university-brochure {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+.ustb-card .brochure-gallery {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+
+.ustb-card .brochure-gallery img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+    box-sizing: border-box;
+    margin: 0 auto 20px;
+}
+
