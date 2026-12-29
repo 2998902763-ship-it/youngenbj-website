@@ -1328,3 +1328,21 @@ body.brochure-modal-open {
 
 /* END OF INBOUND PROGRAMS PAGE */
 
+/* INBOUND PROGRAM IMAGES */
+
+.inbound-program-image img {
+    width: 100%;
+    height: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    display: block;
+}
+
+.inbound-gallery-item img {
+    width: 100%;
+    height: 100%;
+    aspect-ratio: 5 / 4;
+    object-fit: cover;
+    display: block;
+}
+
