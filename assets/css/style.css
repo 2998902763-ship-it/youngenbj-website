@@ -411,56 +411,46 @@
 }
 
 
+/* U.S. UNIVERSITIES - MATCH ABOUT PAGE BANNER */
 
-
-/* U.S. Universities Hero Title */
-
-.partner-hero .hero-copy {
-    max-width: none;
-    width: 100%;
+.page-hero.partner-hero {
+    padding: 105px max(9vw, 28px) 95px;
+    background: var(--navy);
+    color: #fff;
 }
 
-.partner-hero .hero-copy h1 {
-    font-size: 64px;
-    line-height: 1.15;
-    letter-spacing: -0.05em;
-    white-space: nowrap;
-    max-width: none;
+.page-hero.partner-hero h1 {
+    font-family: Manrope, sans-serif;
+    font-size: clamp(42px, 5.5vw, 70px);
+    line-height: 1.08;
+    letter-spacing: -0.055em;
+    font-weight: 600;
+    max-width: 1450px;
+    margin: 0 0 24px;
 }
 
-.partner-hero .hero-copy .lead {
-    font-size: 19px;
+.page-hero.partner-hero h1 em {
+    font-style: normal;
+    color: #80c9f1;
+}
+
+.page-hero.partner-hero .lead {
+    font-size: 17px;
     line-height: 1.8;
     max-width: 850px;
 }
 
 @media (max-width: 768px) {
-    .partner-hero .hero-copy h1 {
-        font-size: 34px;
-        white-space: normal;
+    .page-hero.partner-hero {
+        padding: 75px 25px 65px;
     }
-}
 
-
-/* FINAL FIX - U.S. UNIVERSITIES HERO */
-
-.page-hero.partner-hero h1 {
-    max-width: none;
-    width: 100%;
-    font-size: clamp(38px, 3.2vw, 54px);
-    line-height: 1.2;
-    letter-spacing: -0.05em;
-}
-
-.page-hero.partner-hero {
-    width: 100%;
-}
-
-@media (max-width: 768px) {
     .page-hero.partner-hero h1 {
-        font-size: 36px;
+        font-size: 38px;
         line-height: 1.2;
     }
 }
+
+
 
 
