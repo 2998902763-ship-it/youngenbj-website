@@ -466,3 +466,20 @@
 
 }
 
+
+/* U.S. UNIVERSITIES - BANNER HEIGHT FIX */
+
+.page-hero.partner-hero {
+    height: auto !important;
+    min-height: unset !important;
+
+    padding-top: 105px !important;
+    padding-bottom: 75px !important;
+}
+
+/* Keep the two-line title unchanged */
+.page-hero.partner-hero h1 .hero-title-line {
+    display: block;
+    white-space: nowrap;
+}
+
