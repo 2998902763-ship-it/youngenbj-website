@@ -861,7 +861,12 @@ body.brochure-modal-open {
 .partner-background {
     background-color: #EAF4FB;
     color: #17243A;
-    padding: 90px 8%;
+
+    width: calc(100% - 120px);
+    max-width: 1200px;
+    box-sizing: border-box;
+
+    padding: 90px 60px;
     margin: 60px auto;
 }
 
@@ -890,7 +895,6 @@ body.brochure-modal-open {
     margin-bottom: 22px;
 }
 
-/* Opening quotation */
 .partner-background .background-content p.body-large {
     font-size: 18px;
     line-height: 1.9;
@@ -901,7 +905,9 @@ body.brochure-modal-open {
 /* Mobile adjustment */
 @media (max-width: 768px) {
     .partner-background {
-        padding: 60px 24px;
+        width: calc(100% - 40px);
+        padding: 50px 24px;
+        margin: 40px auto;
     }
 
     .partner-background .background-content p {
