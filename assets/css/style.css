@@ -919,3 +919,412 @@ body.brochure-modal-open {
         font-size: 16px;
     }
 }
+
+
+/* =========================================
+   INBOUND PROGRAMS PAGE
+   ========================================= */
+
+/* 01. INBOUND HERO */
+
+.inbound-hero {
+    position: relative;
+    overflow: hidden;
+}
+
+.inbound-hero .lead {
+    max-width: 690px;
+    margin-bottom: 30px;
+}
+
+
+/* 02. INTRODUCTION */
+
+.inbound-intro {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 85px;
+    align-items: start;
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+.inbound-intro-heading h2 {
+    max-width: 480px;
+    margin-top: 15px;
+}
+
+.inbound-intro-content {
+    padding-top: 30px;
+}
+
+.inbound-intro-content p {
+    line-height: 1.85;
+}
+
+.inbound-intro-content .body-large {
+    font-size: 19px;
+    color: var(--navy);
+    font-weight: 500;
+}
+
+
+/* 03. PROGRAM INTRODUCTION */
+
+.inbound-programs {
+    padding-top: 90px;
+    padding-bottom: 100px;
+    background: #F5F8FC;
+}
+
+.inbound-programs .section-heading {
+    max-width: 760px;
+    margin: 0 auto 75px;
+    text-align: center;
+}
+
+.inbound-programs .section-heading h2 {
+    margin-bottom: 18px;
+}
+
+.inbound-programs .section-heading > p:last-child {
+    max-width: 620px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+
+/* PROGRAM CARDS */
+
+.inbound-program-card {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 65px;
+    align-items: center;
+    max-width: 1180px;
+    margin: 0 auto 105px;
+}
+
+.inbound-program-card:last-child {
+    margin-bottom: 0;
+}
+
+.inbound-program-card.reverse .inbound-program-image {
+    order: 2;
+}
+
+.inbound-program-card.reverse .inbound-program-content {
+    order: 1;
+}
+
+
+/* PROGRAM IMAGE AREAS */
+
+.inbound-program-image {
+    width: 100%;
+    min-width: 0;
+}
+
+.inbound-image-placeholder {
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-start;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    padding: 24px;
+    background: linear-gradient(
+        145deg,
+        #DCE8F4,
+        #B8CEE3
+    );
+    border-radius: 4px;
+}
+
+.inbound-image-placeholder span {
+    position: relative;
+    z-index: 1;
+    color: #173B63;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+}
+
+
+/* PROGRAM CONTENT */
+
+.inbound-program-content {
+    padding: 15px 0;
+}
+
+.inbound-number {
+    display: block;
+    margin-bottom: 20px;
+    color: #A8BED5;
+    font-family: Georgia, serif;
+    font-size: 48px;
+    line-height: 1;
+}
+
+.inbound-program-content .eyebrow {
+    margin-bottom: 14px;
+}
+
+.inbound-program-content h3 {
+    margin: 0 0 12px;
+    color: var(--navy);
+    font-size: clamp(27px, 3vw, 36px);
+    line-height: 1.2;
+}
+
+.inbound-program-content h4 {
+    margin: 0 0 22px;
+    color: #56799D;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 1.5;
+}
+
+.inbound-program-content > p:not(.eyebrow) {
+    margin-bottom: 15px;
+    color: #536477;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+
+/* PROGRAM TAGS */
+
+.inbound-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-top: 25px;
+}
+
+.inbound-tags span {
+    display: inline-block;
+    padding: 8px 13px;
+    border: 1px solid #D8E3EF;
+    border-radius: 2px;
+    color: #456583;
+    font-size: 11px;
+    letter-spacing: 0.3px;
+}
+
+
+/* 04. PHOTO GALLERY */
+
+.inbound-gallery {
+    padding-top: 100px;
+    padding-bottom: 110px;
+}
+
+.inbound-gallery .section-heading {
+    max-width: 720px;
+    margin-bottom: 50px;
+}
+
+.inbound-gallery .section-heading h2 {
+    margin-bottom: 15px;
+}
+
+.inbound-gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    max-width: 1180px;
+    margin: 0 auto;
+}
+
+.inbound-gallery-item {
+    width: 100%;
+    min-width: 0;
+}
+
+.inbound-gallery-item .inbound-image-placeholder {
+    aspect-ratio: 5 / 4;
+    padding: 18px;
+    background: linear-gradient(
+        145deg,
+        #E5EDF5,
+        #C5D6E7
+    );
+}
+
+.inbound-gallery-item:nth-child(2) .inbound-image-placeholder,
+.inbound-gallery-item:nth-child(5) .inbound-image-placeholder {
+    background: linear-gradient(
+        145deg,
+        #D5E3F0,
+        #AEC5DC
+    );
+}
+
+
+/* 05. CUSTOMIZED PROGRAMS */
+
+.inbound-customized {
+    padding-top: 100px;
+    padding-bottom: 110px;
+    background: #F5F8FC;
+}
+
+.inbound-customized-content {
+    max-width: 850px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.inbound-customized-content h2 {
+    max-width: 700px;
+    margin: 18px auto 25px;
+}
+
+.inbound-customized-content p:not(.eyebrow) {
+    max-width: 720px;
+    margin: 0 auto 18px;
+    color: #536477;
+    line-height: 1.9;
+}
+
+.inbound-customized-content .body-large {
+    color: var(--navy);
+    font-size: 19px;
+    font-weight: 500;
+}
+
+.inbound-customized-content .button {
+    margin-top: 20px;
+}
+
+
+/* 06. CTA */
+
+.cta-section > p:not(.eyebrow) {
+    max-width: 620px;
+    margin: 18px auto 28px;
+    color: rgba(255,255,255,0.8);
+    line-height: 1.8;
+}
+
+
+/* 07. TABLET RESPONSIVE */
+
+@media (max-width: 900px) {
+
+    .inbound-intro {
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+    }
+
+    .inbound-program-card {
+        gap: 35px;
+        margin-bottom: 75px;
+    }
+
+    .inbound-program-content h3 {
+        font-size: 28px;
+    }
+
+    .inbound-number {
+        font-size: 40px;
+    }
+
+    .inbound-gallery-grid {
+        gap: 12px;
+    }
+
+}
+
+
+/* 08. MOBILE RESPONSIVE */
+
+@media (max-width: 650px) {
+
+    .inbound-intro {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        padding-top: 65px;
+        padding-bottom: 65px;
+    }
+
+    .inbound-intro-content {
+        padding-top: 0;
+    }
+
+    .inbound-intro-content .body-large {
+        font-size: 17px;
+    }
+
+    .inbound-programs {
+        padding-top: 65px;
+        padding-bottom: 70px;
+    }
+
+    .inbound-programs .section-heading {
+        margin-bottom: 45px;
+    }
+
+    .inbound-program-card {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        margin-bottom: 65px;
+    }
+
+    .inbound-program-card.reverse .inbound-program-image {
+        order: 1;
+    }
+
+    .inbound-program-card.reverse .inbound-program-content {
+        order: 2;
+    }
+
+    .inbound-program-content {
+        padding: 0;
+    }
+
+    .inbound-program-content h3 {
+        font-size: 28px;
+    }
+
+    .inbound-number {
+        margin-bottom: 14px;
+        font-size: 36px;
+    }
+
+    .inbound-gallery {
+        padding-top: 70px;
+        padding-bottom: 75px;
+    }
+
+    .inbound-gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+    }
+
+    .inbound-gallery-item .inbound-image-placeholder {
+        aspect-ratio: 1 / 1;
+        padding: 12px;
+    }
+
+    .inbound-image-placeholder span {
+        font-size: 9px;
+        letter-spacing: 1px;
+    }
+
+    .inbound-customized {
+        padding-top: 70px;
+        padding-bottom: 75px;
+    }
+
+    .inbound-customized-content h2 {
+        font-size: 30px;
+    }
+
+}
+
+
+/* END OF INBOUND PROGRAMS PAGE */
+
