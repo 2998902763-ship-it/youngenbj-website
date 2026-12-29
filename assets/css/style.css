@@ -409,3 +409,20 @@
     max-width: 380px;
     box-sizing: border-box;
 }
+
+
+/* U.S. Universities Hero Title */
+.partner-hero .hero-copy h1 {
+    font-size: 46px;
+    line-height: 1.18;
+    white-space: nowrap;
+    max-width: none;
+}
+
+@media (max-width: 768px) {
+    .partner-hero .hero-copy h1 {
+        font-size: clamp(30px, 6vw, 42px);
+        white-space: normal;
+    }
+}
+
