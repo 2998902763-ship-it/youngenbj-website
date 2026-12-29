@@ -413,31 +413,37 @@
 
 
 
-/* U.S. Universities Hero Title */
+/* U.S. UNIVERSITIES - MATCH ABOUT PAGE HERO */
 
-.partner-hero .hero-copy {
-    max-width: none;
-    width: 100%;
+.partner-hero {
+    min-height: auto;
+    padding: 105px max(9vw, 28px) 95px;
+    display: block;
 }
 
-.partner-hero .hero-copy h1 {
-    font-size: 64px;
+.partner-hero h1 {
+    max-width: none;
+    font-size: clamp(38px, 4.1vw, 64px);
     line-height: 1.15;
     letter-spacing: -0.05em;
-    white-space: nowrap;
-    max-width: none;
+    margin-bottom: 24px;
 }
 
-.partner-hero .hero-copy .lead {
-    font-size: 19px;
-    line-height: 1.8;
+.partner-hero .lead {
     max-width: 850px;
+    font-size: 17px;
+    line-height: 1.8;
 }
 
 @media (max-width: 768px) {
-    .partner-hero .hero-copy h1 {
-        font-size: 34px;
-        white-space: normal;
+    .partner-hero {
+        padding: 75px 28px 65px;
+    }
+
+    .partner-hero h1 {
+        font-size: 36px;
+        line-height: 1.2;
     }
 }
+
 
