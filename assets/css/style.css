@@ -411,7 +411,10 @@
 }
 
 
-/* U.S. UNIVERSITIES - MATCH ABOUT PAGE BANNER */
+/* =====================================
+   U.S. UNIVERSITIES - FINAL HERO DESIGN
+   Match About Us Banner
+===================================== */
 
 .page-hero.partner-hero {
     padding: 105px max(9vw, 28px) 95px;
@@ -421,13 +424,18 @@
 
 .page-hero.partner-hero h1 {
     font-family: Manrope, sans-serif;
-    font-size: clamp(38px, 3.2vw, 50px);
-    line-height: 1.15;
+    font-size: clamp(38px, 3.2vw, 52px);
+    line-height: 1.2;
     letter-spacing: -0.055em;
     font-weight: 600;
-    max-width: none;
     width: 100%;
+    max-width: none;
     margin: 0 0 24px;
+}
+
+.page-hero.partner-hero h1 .hero-title-line {
+    display: block;
+    white-space: nowrap;
 }
 
 .page-hero.partner-hero h1 em {
@@ -442,14 +450,19 @@
 }
 
 @media (max-width: 768px) {
+
     .page-hero.partner-hero {
         padding: 75px 25px 65px;
     }
 
     .page-hero.partner-hero h1 {
-        font-size: 38px;
+        font-size: 36px;
         line-height: 1.2;
     }
-}
 
+    .page-hero.partner-hero h1 .hero-title-line {
+        white-space: normal;
+    }
+
+}
 
