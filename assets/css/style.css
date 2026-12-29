@@ -854,6 +854,7 @@ body.brochure-modal-open {
 
 }
 
+
 /* ==========================================
    INFORMATION & BACKGROUND - LIGHT BLUE
 ========================================== */
@@ -862,11 +863,10 @@ body.brochure-modal-open {
     background-color: #EAF4FB;
     color: #17243A;
 
-    width: auto;
-    max-width: none;
+    max-width: var(--max);
     box-sizing: border-box;
 
-    padding: 90px 60px;
+    padding: 90px 28px;
     margin: 60px auto;
 }
 
@@ -885,7 +885,6 @@ body.brochure-modal-open {
     margin: 0 auto;
 }
 
-/* Paragraph styling */
 .partner-background .background-content p {
     color: #17243A;
     font-size: 16px;
@@ -905,7 +904,6 @@ body.brochure-modal-open {
 /* Mobile adjustment */
 @media (max-width: 768px) {
     .partner-background {
-        width: calc(100% - 40px);
         padding: 50px 24px;
         margin: 40px auto;
     }
@@ -920,4 +918,3 @@ body.brochure-modal-open {
         font-size: 16px;
     }
 }
-
