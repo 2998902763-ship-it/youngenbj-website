@@ -113,169 +113,121 @@
     <div class="university-details-grid">
 
         <!-- BISU -->
-        <details class="university-card">
+        <article class="university-card">
 
-            <summary>
+            <div class="university-cover">
+                <img
+                    src="assets/images/universities/bisu-cover.jpg"
+                    alt="Beijing International Studies University"
+                >
+            </div>
 
-                <div class="university-cover">
-                    <img
-                        src="assets/images/universities/bisu-cover.jpg"
-                        alt="Beijing International Studies University"
-                    >
-                </div>
+            <div class="university-card-info">
 
-                <div class="university-card-info">
+                <p class="eyebrow blue">UNIVERSITY PARTNER 01</p>
 
-                    <p class="eyebrow blue">UNIVERSITY PARTNER 01</p>
+                <h3>BISU</h3>
 
-                    <h3>BISU</h3>
+                <p>
+                    Beijing International Studies University
+                </p>
 
-                    <p>
-                        Beijing International Studies University
-                    </p>
-
-                    <span class="university-expand">
-                        VIEW PROGRAM DETAILS
-                        <span class="expand-icon">+</span>
-                    </span>
-
-                </div>
-
-            </summary>
-
-            <div class="university-brochure">
-
-                <div class="brochure-heading">
-                    <p class="eyebrow blue">PROGRAM BROCHURE</p>
-                    <h3>Beijing International Studies University</h3>
-                </div>
-
-                <div class="brochure-gallery">
-
-                    <img
-                        src="assets/images/universities/bisu-01.jpg"
-                        alt="BISU program brochure page 1"
-                        loading="lazy"
-                    >
-
-                    <img
-                        src="assets/images/universities/bisu-02.jpg"
-                        alt="BISU program brochure page 2"
-                        loading="lazy"
-                    >
-
-                    <img
-                        src="assets/images/universities/bisu-03.jpg"
-                        alt="BISU program brochure page 3"
-                        loading="lazy"
-                    >
-
-                    <img
-                        src="assets/images/universities/bisu-04.jpg"
-                        alt="BISU program brochure page 4"
-                        loading="lazy"
-                    >
-
-                    <img
-                        src="assets/images/universities/bisu-05.jpg"
-                        alt="BISU program brochure page 5"
-                        loading="lazy"
-                    >
-
-                    <img
-                        src="assets/images/universities/bisu-06.jpg"
-                        alt="BISU program brochure page 6"
-                        loading="lazy"
-                    >
-
-                    <img
-                        src="assets/images/universities/bisu-07.jpg"
-                        alt="BISU program brochure page 7"
-                        loading="lazy"
-                    >
-
-                    <img
-                        src="assets/images/universities/bisu-08.jpg"
-                        alt="BISU program brochure page 8"
-                        loading="lazy"
-                    >
-
-                    <img
-                        src="assets/images/universities/bisu-09.jpg"
-                        alt="BISU program brochure page 9"
-                        loading="lazy"
-                    >
-
-                </div>
+                <button
+                    type="button"
+                    class="university-expand"
+                    data-open-brochure="bisu"
+                >
+                    VIEW PROGRAM DETAILS
+                    <span class="expand-icon">↗</span>
+                </button>
 
             </div>
 
-        </details>
+        </article>
 
 
         <!-- USTB -->
-        <details class="university-card ustb-card">
+        <article class="university-card">
 
-            <summary>
+            <div class="university-cover">
+                <img
+                    src="assets/images/universities/ustb-cover.jpg"
+                    alt="University of Science and Technology Beijing"
+                >
+            </div>
 
-                <div class="university-cover ustb-cover">
-                    <img
-                        src="assets/images/universities/ustb-cover.jpg"
-                        alt="University of Science and Technology Beijing"
-                    >
-                </div>
+            <div class="university-card-info">
 
-                <div class="university-card-info">
+                <p class="eyebrow blue">UNIVERSITY PARTNER 02</p>
 
-                    <p class="eyebrow blue">UNIVERSITY PARTNER 02</p>
+                <h3>USTB</h3>
 
-                    <h3>USTB</h3>
+                <p>
+                    University of Science and Technology Beijing
+                </p>
 
-                    <p>
-                        University of Science and Technology Beijing
-                    </p>
-
-                    <span class="university-expand">
-                        VIEW PROGRAM DETAILS
-                        <span class="expand-icon">+</span>
-                    </span>
-
-                </div>
-
-            </summary>
-
-            <div class="university-brochure">
-
-                <div class="brochure-heading">
-                    <p class="eyebrow blue">PROGRAM BROCHURE</p>
-                    <h3>University of Science and Technology Beijing</h3>
-                </div>
-
-                <div class="brochure-gallery">
-
-                    <img
-                        src="assets/images/universities/ustb-01.jpg"
-                        alt="USTB program brochure page 1"
-                        loading="lazy"
-                    >
-
-                    <img
-                        src="assets/images/universities/ustb-02.jpg"
-                        alt="USTB program brochure page 2"
-                        loading="lazy"
-                    >
-
-                    <img
-                        src="assets/images/universities/ustb-03.jpg"
-                        alt="USTB program brochure page 3"
-                        loading="lazy"
-                    >
-
-                </div>
+                <button
+                    type="button"
+                    class="university-expand"
+                    data-open-brochure="ustb"
+                >
+                    VIEW PROGRAM DETAILS
+                    <span class="expand-icon">↗</span>
+                </button>
 
             </div>
 
-        </details>
+        </article>
+
+    </div>
+
+
+    <!-- UNIVERSITY BROCHURE MODAL -->
+    <div
+        class="brochure-modal"
+        id="brochureModal"
+        aria-hidden="true"
+        hidden
+    >
+
+        <div class="brochure-modal-overlay" data-close-brochure></div>
+
+        <div
+            class="brochure-modal-dialog"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="brochureModalTitle"
+            tabindex="-1"
+        >
+
+            <div class="brochure-modal-header">
+
+                <div>
+                    <p class="eyebrow blue">PROGRAM BROCHURE</p>
+
+                    <h2 id="brochureModalTitle">
+                        University Program
+                    </h2>
+                </div>
+
+                <button
+                    type="button"
+                    class="brochure-modal-close"
+                    aria-label="Close brochure"
+                    data-close-brochure
+                >
+                    &times;
+                </button>
+
+            </div>
+
+            <div
+                class="brochure-modal-gallery"
+                id="brochureModalGallery"
+            >
+            </div>
+
+        </div>
 
     </div>
 
