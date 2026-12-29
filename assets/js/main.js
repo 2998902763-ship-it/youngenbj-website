@@ -149,4 +149,107 @@ document.addEventListener("DOMContentLoaded", () => {
 
     showImage(0);
   });
+  
+  // 5. University brochure modal
+  const brochureModal = document.querySelector("#brochureModal");
+  const brochureTitle = document.querySelector("#brochureModalTitle");
+  const brochureGallery = document.querySelector("#brochureModalGallery");
+  const brochureOpenButtons = document.querySelectorAll("[data-open-brochure]");
+  const brochureCloseButtons = document.querySelectorAll("[data-close-brochure]");
+
+  if (brochureModal && brochureTitle && brochureGallery) {
+
+    const brochureData = {
+      bisu: {
+        title: "Beijing International Studies University",
+        images: [
+          "assets/images/universities/bisu-01.jpg",
+          "assets/images/universities/bisu-02.jpg",
+          "assets/images/universities/bisu-03.jpg",
+          "assets/images/universities/bisu-04.jpg",
+          "assets/images/universities/bisu-05.jpg",
+          "assets/images/universities/bisu-06.jpg",
+          "assets/images/universities/bisu-07.jpg",
+          "assets/images/universities/bisu-08.jpg",
+          "assets/images/universities/bisu-09.jpg"
+        ]
+      },
+
+      ustb: {
+        title: "University of Science and Technology Beijing",
+        images: [
+          "assets/images/universities/ustb-01.jpg",
+          "assets/images/universities/ustb-02.jpg",
+          "assets/images/universities/ustb-03.jpg"
+        ]
+      }
+    };
+
+    let lastFocusedElement = null;
+
+    function openBrochure(university) {
+      const data = brochureData[university];
+
+      if (!data) return;
+
+      lastFocusedElement = document.activeElement;
+
+      brochureTitle.textContent = data.title;
+      brochureGallery.innerHTML = "";
+
+      data.images.forEach((src, index) => {
+        const image = document.createElement("img");
+
+        image.src = src;
+        image.alt = `${data.title} program brochure page ${index + 1}`;
+        image.loading = index < 2 ? "eager" : "lazy";
+
+        brochureGallery.appendChild(image);
+      });
+
+      brochureGallery.scrollTop = 0;
+
+      brochureModal.hidden = false;
+      brochureModal.setAttribute("aria-hidden", "false");
+
+      document.body.classList.add("brochure-modal-open");
+
+      const closeButton = brochureModal.querySelector(".brochure-modal-close");
+
+      if (closeButton) {
+        closeButton.focus();
+      }
+    }
+
+    function closeBrochure() {
+      if (brochureModal.hidden) return;
+
+      brochureModal.hidden = true;
+      brochureModal.setAttribute("aria-hidden", "true");
+
+      document.body.classList.remove("brochure-modal-open");
+
+      brochureGallery.innerHTML = "";
+
+      if (lastFocusedElement) {
+        lastFocusedElement.focus();
+      }
+    }
+
+    brochureOpenButtons.forEach((button) => {
+      button.addEventListener("click", () => {
+        openBrochure(button.dataset.openBrochure);
+      });
+    });
+
+    brochureCloseButtons.forEach((button) => {
+      button.addEventListener("click", closeBrochure);
+    });
+
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && !brochureModal.hidden) {
+        closeBrochure();
+      }
+    });
+  }
 });
