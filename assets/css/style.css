@@ -862,8 +862,8 @@ body.brochure-modal-open {
     background-color: #EAF4FB;
     color: #17243A;
 
-    width: calc(100% - 120px);
-    max-width: 1200px;
+    width: auto;
+    max-width: none;
     box-sizing: border-box;
 
     padding: 90px 60px;
