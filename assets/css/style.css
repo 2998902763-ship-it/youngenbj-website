@@ -441,3 +441,26 @@
     }
 }
 
+
+/* FINAL FIX - U.S. UNIVERSITIES HERO */
+
+.page-hero.partner-hero h1 {
+    max-width: none;
+    width: 100%;
+    font-size: clamp(38px, 3.2vw, 54px);
+    line-height: 1.2;
+    letter-spacing: -0.05em;
+}
+
+.page-hero.partner-hero {
+    width: 100%;
+}
+
+@media (max-width: 768px) {
+    .page-hero.partner-hero h1 {
+        font-size: 36px;
+        line-height: 1.2;
+    }
+}
+
+
