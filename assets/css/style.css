@@ -421,11 +421,12 @@
 
 .page-hero.partner-hero h1 {
     font-family: Manrope, sans-serif;
-    font-size: clamp(42px, 5.5vw, 70px);
-    line-height: 1.08;
+    font-size: clamp(38px, 3.2vw, 50px);
+    line-height: 1.15;
     letter-spacing: -0.055em;
     font-weight: 600;
-    max-width: 1450px;
+    max-width: none;
+    width: 100%;
     margin: 0 0 24px;
 }
 
@@ -450,7 +451,5 @@
         line-height: 1.2;
     }
 }
-
-
 
 
