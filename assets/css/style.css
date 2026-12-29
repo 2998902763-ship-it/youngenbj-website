@@ -412,7 +412,8 @@
 
 
 
-/* U.S. Universities Hero Title - Two Lines */
+
+/* U.S. Universities Hero Title */
 
 .partner-hero .hero-copy {
     max-width: none;
@@ -420,17 +421,24 @@
 }
 
 .partner-hero .hero-copy h1 {
-    font-size: 44px;
-    line-height: 1.2;
-    letter-spacing: -0.045em;
+    font-size: 58px;
+    line-height: 1.15;
+    letter-spacing: -0.05em;
     white-space: nowrap;
     max-width: none;
 }
 
+.partner-hero .hero-copy .lead {
+    font-size: 19px;
+    line-height: 1.8;
+    max-width: 850px;
+}
+
 @media (max-width: 768px) {
     .partner-hero .hero-copy h1 {
-        font-size: 32px;
+        font-size: 34px;
         white-space: normal;
     }
 }
+
 
