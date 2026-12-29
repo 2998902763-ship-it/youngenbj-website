@@ -411,25 +411,34 @@
 }
 
 
-/* =====================================
-   U.S. UNIVERSITIES - FINAL HERO DESIGN
-   Match About Us Banner
-===================================== */
+
+/* ==========================================
+   U.S. UNIVERSITIES - FINAL BANNER
+   Consistent with About Us
+========================================== */
 
 .page-hero.partner-hero {
+    min-height: unset !important;
+    height: auto !important;
+
     padding: 105px max(9vw, 28px) 95px;
+
     background: var(--navy);
     color: #fff;
 }
 
+/* Two fixed title lines */
+
 .page-hero.partner-hero h1 {
+    width: 100%;
+    max-width: none !important;
+
     font-family: Manrope, sans-serif;
-    font-size: clamp(38px, 3.2vw, 52px);
+    font-size: clamp(38px, 4vw, 58px);
     line-height: 1.2;
     letter-spacing: -0.055em;
     font-weight: 600;
-    width: 100%;
-    max-width: none;
+
     margin: 0 0 24px;
 }
 
@@ -443,11 +452,15 @@
     color: #80c9f1;
 }
 
+/* Description */
+
 .page-hero.partner-hero .lead {
     font-size: 17px;
     line-height: 1.8;
     max-width: 850px;
 }
+
+/* Mobile */
 
 @media (max-width: 768px) {
 
@@ -464,22 +477,5 @@
         white-space: normal;
     }
 
-}
-
-
-/* U.S. UNIVERSITIES - BANNER HEIGHT FIX */
-
-.page-hero.partner-hero {
-    height: auto !important;
-    min-height: unset !important;
-
-    padding-top: 105px !important;
-    padding-bottom: 75px !important;
-}
-
-/* Keep the two-line title unchanged */
-.page-hero.partner-hero h1 .hero-title-line {
-    display: block;
-    white-space: nowrap;
 }
 
