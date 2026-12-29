@@ -854,3 +854,63 @@ body.brochure-modal-open {
 
 }
 
+/* ==========================================
+   INFORMATION & BACKGROUND - LIGHT BLUE
+========================================== */
+
+.partner-background {
+    background-color: #EAF4FB;
+    color: #17243A;
+    padding: 90px 8%;
+}
+
+/* Section heading */
+.partner-background h2 {
+    color: #17243A;
+    text-align: left;
+    max-width: none;
+    margin: 20px 0 36px;
+}
+
+/* Body content */
+.partner-background .background-content {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+/* Paragraph styling */
+.partner-background .background-content p {
+    color: #17243A;
+    font-size: 16px;
+    line-height: 1.9;
+    text-align: left;
+    text-indent: 4em;
+    margin-bottom: 22px;
+}
+
+/* Opening quotation */
+.partner-background .background-content p.body-large {
+    font-size: 18px;
+    line-height: 1.9;
+    font-weight: 500;
+    margin-bottom: 30px;
+}
+
+/* Mobile adjustment */
+@media (max-width: 768px) {
+    .partner-background {
+        padding: 60px 24px;
+    }
+
+    .partner-background .background-content p {
+        font-size: 15px;
+        line-height: 1.8;
+        text-indent: 2em;
+    }
+
+    .partner-background .background-content p.body-large {
+        font-size: 16px;
+    }
+}
+
