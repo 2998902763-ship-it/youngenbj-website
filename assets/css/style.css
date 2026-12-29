@@ -862,7 +862,7 @@ body.brochure-modal-open {
     background-color: #EAF4FB;
     color: #17243A;
     padding: 90px 8%;
-    margin: 60px 0;
+    margin: 60px auto;
 }
 
 /* Section heading */
