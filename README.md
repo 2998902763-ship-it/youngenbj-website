@@ -10,6 +10,7 @@ A static, seven-page website built with HTML, CSS and vanilla JavaScript for Git
 - `program-details.html` — Program Details template
 - `us-universities.html` — For U.S. Universities
 - `contact.html` — Contact Us
+- `apply.html` — Apply Now
 
 ## Publish with GitHub Pages
 1. Upload all files and folders in this project to the root of your GitHub repository.
