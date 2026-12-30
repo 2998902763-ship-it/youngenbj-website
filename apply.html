@@ -1,1 +1,425 @@
 
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Apply Now | Youngen International</title>
+<link rel="stylesheet" href="assets/css/style.css">
+<script defer src="assets/js/main.js"></script>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header class="site-header">
+    <a class="brand" href="index.html">
+        <img class="brand-logo" src="./assets/official%20sign.png" alt="Youngen Logo">
+        <span>YOUNGEN <small>INTERNATIONAL</small></span>
+    </a>
+
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+
+    <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="outbound.html">Outbound Programs</a>
+        <a href="inbound.html">Inbound Programs</a>
+        <a href="us-universities.html">For U.S. Universities</a>
+        <a class="nav-cta" href="contact.html">Contact Us</a>
+    </nav>
+</header>
+
+<main>
+
+<!-- 01. APPLICATION HERO -->
+<section class="apply-hero">
+    <p class="eyebrow">YOUNGEN INTERNATIONAL</p>
+
+    <h1>Program Application</h1>
+
+    <h2>Explore China. Connect with the World.</h2>
+
+    <p>
+        Interested in joining one of our educational programs in China?
+        Tell us a little about yourself and we'll be happy to connect with you.
+    </p>
+
+    <p class="apply-hero-note">
+        Complete the form below to express your interest.
+        Our team will contact you via email with further information.
+    </p>
+</section>
+
+
+<!-- 02. APPLICATION FORM -->
+<section class="section apply-section">
+
+    <div class="apply-container">
+
+        <div class="apply-intro">
+            <p class="eyebrow blue">GET STARTED</p>
+            <h2>Let's Get to Know You.</h2>
+            <p>
+                Please provide the following information so we can
+                better understand your interests and connect you
+                with the right program.
+            </p>
+            <p class="apply-required-note">
+                Fields marked with * are required.
+            </p>
+        </div>
+
+
+        <form class="application-form" id="applicationForm">
+
+            <!-- PERSONAL INFORMATION -->
+            <fieldset class="apply-group">
+
+                <legend>
+                    <span>01</span>
+                    Personal Information
+                </legend>
+
+                <div class="apply-grid">
+
+                    <div class="apply-field">
+                        <label for="fullName">Full Name <span>*</span></label>
+                        <input type="text" id="fullName" name="full_name"
+                               placeholder="Enter your full name" required>
+                    </div>
+
+                    <div class="apply-field">
+                        <label for="email">Email Address <span>*</span></label>
+                        <input type="email" id="email" name="email"
+                               placeholder="Enter your email address" required>
+                    </div>
+
+                    <div class="apply-field">
+                        <label for="gender">Gender</label>
+                        <select id="gender" name="gender">
+                            <option value="">Select an option</option>
+                            <option>Female</option>
+                            <option>Male</option>
+                            <option>Prefer not to say</option>
+                        </select>
+                    </div>
+
+                    <div class="apply-field">
+                        <label for="citizenship">Citizenship <span>*</span></label>
+                        <select id="citizenship" name="citizenship" required>
+                            <option value="">Select an option</option>
+                            <option value="American">American</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="apply-field conditional-field"
+                         id="otherCitizenshipField" hidden>
+                        <label for="otherCitizenship">
+                            Please specify your citizenship <span>*</span>
+                        </label>
+                        <input type="text" id="otherCitizenship"
+                               name="other_citizenship"
+                               placeholder="Enter your citizenship">
+                    </div>
+
+                    <div class="apply-field">
+                        <label for="birthYear">Year of Birth <span>*</span></label>
+                        <input type="text" id="birthYear" name="birth_year"
+                               inputmode="numeric" maxlength="4"
+                               pattern="[0-9]{4}" placeholder="e.g. 2003" required>
+                    </div>
+
+                    <div class="apply-field">
+                        <label>Do you hold a U.S. passport? <span>*</span></label>
+                        <div class="apply-radio-group">
+                            <label>
+                                <input type="radio" name="us_passport"
+                                       value="Yes" required>
+                                Yes
+                            </label>
+                            <label>
+                                <input type="radio" name="us_passport"
+                                       value="No">
+                                No
+                            </label>
+                        </div>
+                    </div>
+
+                </div>
+            </fieldset>
+
+
+            <!-- EDUCATIONAL BACKGROUND -->
+            <fieldset class="apply-group">
+
+                <legend>
+                    <span>02</span>
+                    Educational Background
+                </legend>
+
+                <div class="apply-grid">
+
+                    <div class="apply-field">
+                        <label for="institution">
+                            Current Institution <span>*</span>
+                        </label>
+                        <input type="text" id="institution"
+                               name="institution"
+                               placeholder="Enter your university or school"
+                               required>
+                    </div>
+
+                    <div class="apply-field">
+                        <label for="academicLevel">
+                            Current Academic Level <span>*</span>
+                        </label>
+                        <select id="academicLevel" name="academic_level" required>
+                            <option value="">Select your academic level</option>
+                            <option value="Graduate">Graduate</option>
+                            <option value="Undergraduate">Undergraduate</option>
+                            <option value="High School">High School</option>
+                        </select>
+                    </div>
+
+                </div>
+            </fieldset>
+
+
+            <!-- PROGRAM INFORMATION -->
+            <fieldset class="apply-group">
+
+                <legend>
+                    <span>03</span>
+                    Program Information
+                </legend>
+
+                <div class="apply-field">
+
+                    <label>
+                        Program of Interest <span>*</span>
+                    </label>
+
+                    <div class="apply-program-options">
+
+                        <label class="apply-option">
+                            <input type="radio" name="program"
+                                   value="BISU - Beijing International Studies University"
+                                   required>
+                            <span>
+                                <strong>BISU</strong>
+                                <small>Beijing International Studies University</small>
+                            </span>
+                        </label>
+
+                        <label class="apply-option">
+                            <input type="radio" name="program"
+                                   value="USTB - University of Science and Technology Beijing">
+                            <span>
+                                <strong>USTB</strong>
+                                <small>University of Science and Technology Beijing</small>
+                            </span>
+                        </label>
+
+                        <label class="apply-option">
+                            <input type="radio" name="program"
+                                   value="Other / Customized Program">
+                            <span>
+                                <strong>Other / Customized Program</strong>
+                                <small>I'm interested in a different program or arrangement.</small>
+                            </span>
+                        </label>
+
+                    </div>
+
+                </div>
+
+                <div class="apply-field conditional-field"
+                     id="otherProgramField" hidden>
+
+                    <label for="otherProgram">
+                        Tell us about your program interests <span>*</span>
+                    </label>
+
+                    <textarea id="otherProgram" name="other_program"
+                              rows="3"
+                              placeholder="Describe the type of program you're interested in..."></textarea>
+
+                </div>
+
+                <div class="apply-field">
+                    <label for="programPeriod">
+                        Preferred Program Period
+                    </label>
+                    <input type="text" id="programPeriod"
+                           name="program_period"
+                           placeholder="e.g. Summer 2027">
+                </div>
+
+            </fieldset>
+
+
+            <!-- ADDITIONAL INFORMATION -->
+            <fieldset class="apply-group">
+
+                <legend>
+                    <span>04</span>
+                    Additional Information
+                </legend>
+
+                <div class="apply-field">
+                    <label for="additionalInfo">
+                        Additional Information
+                    </label>
+                    <textarea id="additionalInfo"
+                              name="additional_information"
+                              rows="5"
+                              placeholder="Tell us about your interests, expectations, or any questions you may have..."></textarea>
+                </div>
+
+                <div class="apply-field">
+                    <label for="referral">
+                        How Did You Hear About Us?
+                    </label>
+                    <select id="referral" name="referral">
+                        <option value="">Select an option</option>
+                        <option>University / Professor</option>
+                        <option>Friend / Referral</option>
+                        <option>Social Media</option>
+                        <option>Website Search</option>
+                        <option>Other</option>
+                    </select>
+                </div>
+
+            </fieldset>
+
+
+            <!-- SUBMIT -->
+            <div class="apply-submit">
+
+                <p>
+                    Thank you for your interest in Youngen International.
+                    We look forward to connecting with you!
+                </p>
+
+                <button type="submit" class="apply-submit-btn">
+                    SUBMIT APPLICATION
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</section>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer class="site-footer">
+
+    <div class="footer-brand">
+
+        <a class="brand" href="index.html">
+            <img class="brand-logo" src="./assets/official%20sign.png" alt="Youngen Logo">
+            <span>YOUNGEN <small>INTERNATIONAL</small></span>
+        </a>
+
+        <p>Connecting China and the world through education.</p>
+
+    </div>
+
+    <div class="footer-links">
+
+        <div>
+            <b>Explore</b>
+            <a href="about.html">About Us</a>
+            <a href="outbound.html">Outbound Programs</a>
+        </div>
+
+        <div>
+            <b>Work With Us</b>
+            <a href="us-universities.html">For U.S. Universities</a>
+            <a href="contact.html">Contact Us</a>
+        </div>
+
+        <div>
+            <b>Contact</b>
+            <a href="mailto:youngen.inc@youngenbj.com">
+                youngen.inc@youngenbj.com
+            </a>
+            <span>Beijing, China</span>
+        </div>
+
+    </div>
+
+    <div class="copyright">
+        © <span data-year></span> Youngen International. All rights reserved.
+    </div>
+
+</footer>
+
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const citizenship = document.getElementById("citizenship");
+    const otherCitizenshipField =
+        document.getElementById("otherCitizenshipField");
+    const otherCitizenship =
+        document.getElementById("otherCitizenship");
+
+    const programRadios =
+        document.querySelectorAll('input[name="program"]');
+    const otherProgramField =
+        document.getElementById("otherProgramField");
+    const otherProgram =
+        document.getElementById("otherProgram");
+
+    function updateCitizenship() {
+        const isOther = citizenship.value === "Other";
+
+        otherCitizenshipField.hidden = !isOther;
+        otherCitizenship.required = isOther;
+
+        if (!isOther) otherCitizenship.value = "";
+    }
+
+    function updateProgram() {
+        const selected = document.querySelector(
+            'input[name="program"]:checked'
+        );
+
+        const isOther = selected &&
+                        selected.value === "Other / Customized Program";
+
+        otherProgramField.hidden = !isOther;
+        otherProgram.required = !!isOther;
+
+        if (!isOther) otherProgram.value = "";
+    }
+
+    citizenship.addEventListener("change", updateCitizenship);
+
+    programRadios.forEach(function (radio) {
+        radio.addEventListener("change", updateProgram);
+    });
+
+    updateCitizenship();
+    updateProgram();
+
+    document.getElementById("applicationForm")
+        .addEventListener("submit", function (event) {
+            event.preventDefault();
+            alert("The application form is currently under development. Please check back soon!");
+        });
+
+});
+</script>
+
+</body>
+</html>
