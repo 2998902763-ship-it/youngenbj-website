@@ -73,7 +73,12 @@
         </div>
 
 
-        <form class="application-form" id="applicationForm">
+      <form
+  class="application-form"
+  id="applicationForm"
+  action="https://formspree.io/f/xpprbgoa"
+  method="POST"
+>
 
             <!-- PERSONAL INFORMATION -->
             <fieldset class="apply-group">
@@ -366,6 +371,7 @@
 </footer>
 
 
+
 <script>
 document.addEventListener("DOMContentLoaded", function () {
 
@@ -397,7 +403,7 @@ document.addEventListener("DOMContentLoaded", function () {
         );
 
         const isOther = selected &&
-                        selected.value === "Other / Customized Program";
+            selected.value === "Other / Customized Program";
 
         otherProgramField.hidden = !isOther;
         otherProgram.required = !!isOther;
@@ -413,12 +419,6 @@ document.addEventListener("DOMContentLoaded", function () {
 
     updateCitizenship();
     updateProgram();
-
-    document.getElementById("applicationForm")
-        .addEventListener("submit", function (event) {
-            event.preventDefault();
-            alert("The application form is currently under development. Please check back soon!");
-        });
 
 });
 </script>
