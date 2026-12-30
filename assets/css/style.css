@@ -1346,3 +1346,431 @@ body.brochure-modal-open {
     display: block;
 }
 
+
+/* ==========================================
+   APPLY PAGE - APPLICATION FORM DESIGN
+========================================== */
+
+/* 01. APPLICATION HERO */
+
+.apply-hero {
+    background: var(--navy);
+    color: #fff;
+    padding: 100px max(9vw, 28px) 90px;
+}
+
+.apply-hero .eyebrow {
+    margin-bottom: 22px;
+}
+
+.apply-hero h1 {
+    font-family: Manrope, sans-serif;
+    font-size: clamp(42px, 5vw, 64px);
+    line-height: 1.15;
+    letter-spacing: -0.05em;
+    font-weight: 600;
+    margin: 0 0 18px;
+}
+
+.apply-hero h2 {
+    color: #8acbf0;
+    font-family: Manrope, sans-serif;
+    font-size: clamp(19px, 2vw, 25px);
+    font-weight: 500;
+    margin: 0 0 22px;
+}
+
+.apply-hero > p:not(.eyebrow) {
+    max-width: 680px;
+    color: #d0dcec;
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.apply-hero .apply-hero-note {
+    margin-top: 25px;
+    padding-left: 18px;
+    border-left: 2px solid #65b9e7;
+    color: #a9c5df;
+    font-size: 12px;
+}
+
+
+/* 02. APPLICATION SECTION */
+
+.apply-section {
+    max-width: none;
+    background: #f3f7fb;
+    padding: 85px 28px 110px;
+}
+
+.apply-container {
+    width: 100%;
+    max-width: 940px;
+    margin: 0 auto;
+}
+
+
+/* 03. INTRODUCTION */
+
+.apply-intro {
+    margin-bottom: 42px;
+}
+
+.apply-intro .eyebrow {
+    margin-bottom: 14px;
+}
+
+.apply-intro h2 {
+    font-size: clamp(30px, 3.5vw, 40px);
+    margin-bottom: 15px;
+}
+
+.apply-intro > p:not(.eyebrow) {
+    max-width: 650px;
+    color: #65738a;
+    font-size: 14px;
+    line-height: 1.85;
+}
+
+.apply-intro .apply-required-note {
+    margin-top: 20px;
+    color: #8492a5;
+    font-size: 11px;
+}
+
+
+/* 04. FORM CONTAINER */
+
+.application-form {
+    background: #fff;
+    padding: 45px 48px;
+    border: 1px solid #e1e9f1;
+    border-radius: 8px;
+    box-shadow: 0 12px 40px rgba(7, 22, 61, 0.045);
+}
+
+
+/* 05. FORM GROUPS */
+
+.apply-group {
+    min-width: 0;
+    margin: 0 0 42px;
+    padding: 0 0 38px;
+    border: 0;
+    border-bottom: 1px solid #e5ebf1;
+}
+
+.apply-group:last-of-type {
+    margin-bottom: 30px;
+}
+
+.apply-group legend {
+    width: 100%;
+    padding: 0;
+    margin-bottom: 28px;
+    color: var(--navy);
+    font-family: Manrope, sans-serif;
+    font-size: 21px;
+    font-weight: 700;
+}
+
+.apply-group legend span {
+    display: inline-block;
+    margin-right: 12px;
+    color: #48a6d7;
+    font-size: 13px;
+    letter-spacing: 1px;
+    vertical-align: middle;
+}
+
+
+/* 06. FORM GRID */
+
+.apply-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px 24px;
+}
+
+.apply-field {
+    min-width: 0;
+    margin-bottom: 23px;
+}
+
+.apply-grid .apply-field {
+    margin-bottom: 0;
+}
+
+.apply-field > label {
+    display: block;
+    margin-bottom: 9px;
+    color: #344761;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.apply-field > label span {
+    color: #238fc8;
+}
+
+
+/* 07. INPUTS AND SELECTS */
+
+.apply-field input[type="text"],
+.apply-field input[type="email"],
+.apply-field select,
+.apply-field textarea {
+    display: block;
+    width: 100%;
+    min-height: 47px;
+    padding: 12px 14px;
+    border: 1px solid #dce5ee;
+    border-radius: 4px;
+    background: #fff;
+    color: var(--ink);
+    font-family: "DM Sans", sans-serif;
+    font-size: 13px;
+    transition: border-color .2s ease, box-shadow .2s ease;
+}
+
+.apply-field input::placeholder,
+.apply-field textarea::placeholder {
+    color: #a3afbd;
+}
+
+.apply-field input:focus,
+.apply-field select:focus,
+.apply-field textarea:focus {
+    outline: none;
+    border-color: #58a9d8;
+    box-shadow: 0 0 0 3px rgba(75, 169, 223, .12);
+}
+
+.apply-field textarea {
+    min-height: 110px;
+    resize: vertical;
+    line-height: 1.7;
+}
+
+.apply-field select {
+    cursor: pointer;
+}
+
+
+/* 08. CONDITIONAL FIELDS */
+
+.apply-field[hidden] {
+    display: none !important;
+}
+
+.conditional-field {
+    padding: 18px;
+    background: #f3f8fc;
+    border-left: 3px solid #69b9e5;
+    border-radius: 3px;
+}
+
+
+/* 09. RADIO BUTTONS */
+
+.apply-radio-group {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    min-height: 47px;
+}
+
+.apply-radio-group label {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    color: #52647a;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.apply-radio-group input,
+.apply-option input {
+    accent-color: #1688c6;
+    cursor: pointer;
+}
+
+
+/* 10. PROGRAM OPTIONS */
+
+.apply-program-options {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+    margin-top: 12px;
+}
+
+.apply-option {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 17px 20px;
+    border: 1px solid #dce5ee;
+    border-radius: 4px;
+    background: #fff;
+    cursor: pointer;
+    transition: border-color .2s ease, background .2s ease;
+}
+
+.apply-option:hover {
+    border-color: #72b8df;
+    background: #f7fbfe;
+}
+
+.apply-option:has(input:checked) {
+    border-color: #368fc1;
+    background: #f0f7fc;
+}
+
+.apply-option input {
+    flex-shrink: 0;
+    width: 16px;
+    height: 16px;
+}
+
+.apply-option span {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.apply-option strong {
+    color: var(--navy);
+    font-family: Manrope, sans-serif;
+    font-size: 14px;
+}
+
+.apply-option small {
+    color: #77869a;
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+
+/* 11. SUBMIT AREA */
+
+.apply-submit {
+    padding-top: 12px;
+    text-align: center;
+}
+
+.apply-submit p {
+    max-width: 550px;
+    margin: 0 auto 25px;
+    color: #718096;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+.apply-submit-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 230px;
+    padding: 16px 28px;
+    border: 1px solid var(--navy);
+    border-radius: 4px;
+    background: var(--navy);
+    color: #fff;
+    font-family: "DM Sans", sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: background .2s ease, transform .2s ease;
+}
+
+.apply-submit-btn:hover {
+    background: #17427e;
+    transform: translateY(-2px);
+}
+
+
+/* 12. TABLET RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .apply-hero {
+        padding: 75px 28px 65px;
+    }
+
+    .apply-section {
+        padding: 65px 22px 80px;
+    }
+
+    .application-form {
+        padding: 32px 25px;
+    }
+
+    .apply-grid {
+        gap: 22px 18px;
+    }
+}
+
+
+/* 13. MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .apply-hero {
+        padding: 65px 24px 55px;
+    }
+
+    .apply-hero h1 {
+        font-size: 39px;
+    }
+
+    .apply-hero h2 {
+        font-size: 19px;
+    }
+
+    .apply-hero > p:not(.eyebrow) {
+        font-size: 14px;
+    }
+
+    .apply-section {
+        padding: 55px 16px 70px;
+    }
+
+    .apply-intro {
+        margin-bottom: 30px;
+    }
+
+    .application-form {
+        padding: 28px 20px;
+    }
+
+    .apply-grid {
+        grid-template-columns: 1fr;
+        gap: 22px;
+    }
+
+    .apply-group {
+        margin-bottom: 32px;
+        padding-bottom: 30px;
+    }
+
+    .apply-group legend {
+        font-size: 19px;
+    }
+
+    .apply-program-options {
+        gap: 10px;
+    }
+
+    .apply-option {
+        padding: 15px;
+    }
+
+    .apply-submit-btn {
+        width: 100%;
+    }
+}
+
+
