@@ -501,19 +501,34 @@
                               placeholder="Tell us about your interests, expectations, or any questions you may have..."></textarea>
                 </div>
 
-                <div class="apply-field">
-                    <label for="referral">
-                        How Did You Hear About Us?
-                    </label>
-                    <select id="referral" name="referral">
-                        <option value="">Select an option</option>
-                        <option>University / Professor</option>
-                        <option>Friend / Referral</option>
-                        <option>Social Media</option>
-                        <option>Website Search</option>
-                        <option>Other</option>
-                    </select>
-                </div>
+               
+<div class="apply-field">
+    <label for="referral">
+        How Did You Hear About Us?
+    </label>
+
+    <select id="referral" name="referral">
+        <option value="">Select an option</option>
+        <option>University / Professor</option>
+        <option>Friend / Referral</option>
+        <option>Social Media</option>
+        <option>Website Search</option>
+        <option>Other</option>
+    </select>
+</div>
+
+<div class="apply-field conditional-field"
+     id="otherReferralField" hidden>
+
+    <label for="otherReferral">
+        Please specify <span>*</span>
+    </label>
+
+    <input type="text"
+           id="otherReferral"
+           name="other_referral"
+           placeholder="Please tell us how you heard about us...">
+</div>
 
             </fieldset>
 
